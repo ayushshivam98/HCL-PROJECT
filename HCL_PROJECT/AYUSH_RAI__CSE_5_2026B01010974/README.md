@@ -98,6 +98,3 @@ Practice data · rows with missing values removed · associations, not causes ·
 
 ## 🧰 Tools
 Python · pandas · NumPy · matplotlib · seaborn · SciPy · Jupyter · Git/GitHub
-
-## 👤 Author
-**Your Name**: B.Tech 1st Year, ABES · [LinkedIn](#) · [GitHub](#) *(replace with your details)*
